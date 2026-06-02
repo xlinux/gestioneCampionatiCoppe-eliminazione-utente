@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eliminazione Account - Gestione Campionati Coppe</title>
+<style>
+body{
+    font-family:Arial,sans-serif;
+    max-width:800px;
+    margin:40px auto;
+    padding:20px;
+    line-height:1.6;
+}
+h1{
+    color:#2e7d32;
+}
+.box{
+    background:#f5f5f5;
+    padding:20px;
+    border-radius:8px;
+    margin-top:20px;
+}
+</style>
+</head>
+<body>
+
+<h1>Eliminazione Account</h1>
+
+<p>
+Gli utenti dell'app <strong>Gestione Campionati Coppe</strong> possono richiedere
+l'eliminazione del proprio account e dei dati associati.
+</p>
+
+<div class="box">
+    <h2>Come richiedere l'eliminazione</h2>
+
+    <p>
+        Invia una email a:
+    </p>
+
+    <p>
+        <strong>xdabenx@gmail.com</strong>
+    </p>
+
+    <p>
+        indicando l'indirizzo email utilizzato per l'accesso all'app e la richiesta di eliminazione dell'account.
+    </p>
+</div>
+
+<div class="box">
+    <h2>Dati eliminati</h2>
+
+    <ul>
+        <li>Account utente</li>
+        <li>Dati di autenticazione</li>
+        <li>Dati personali associati all'account</li>
+    </ul>
+</div>
+
+<div class="box">
+    <h2>Tempi di elaborazione</h2>
+
+    <p>
+        Le richieste vengono normalmente elaborate entro 30 giorni dalla ricezione.
+    </p>
+</div>
+
+</body>
+</html>
